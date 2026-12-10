@@ -8,6 +8,18 @@
 
 Aspiring web developer building websites with HTML,CSS,Javascript. Currently studying [Special and Inclusive Education / B.Ed. (Honours) at University of Rajshahi].
 
+## 👤 About Me
+I am currently an undergraduate student in Special Education at the Institute of Education and Research, University of Rajshahi. My academic journey is driven by a deep commitment to inclusive education and creating meaningful change in the lives of children with diverse needs.
+
+Beyond the classroom, I'm a Human Rights Activist. I actively serve as a volunteer at Human Rights Development Centre (HRDC), a non-profit organization in Bangladesh dedicated to advancing human rights, democracy, and providing psychosocial support to survivors of violence. At HRDC, we committed to promoting and protecting human rights across Bangladesh. In collaboration with our partners, we work to eliminate discrimination, torture, and all forms of abuse; support the rehabilitation and empowerment of survivors.
+
+Besides, Parliamentary Debate is my passion. I am serving as Asst. Secretary of Debate (ADS) at Group of Liberal Debaters (GOLD) Bangladesh, Rajshahi University. I am an Associate Member at Rajshahi University Model United Nations Association (RUMUNA), member at Physically-challenged Development Forum (PDF), Rajshahi University,  Consumer Youth Bangladesh (CYB), Rajshahi University and Rajshahi University Education Club (RUEC) .
+
+My work intersects human rights, inclusive education, social equity, community empowerment and sustainable development through ensuring education for all. All fueled by a growing interest in educational research. I aspire to pursue higher studies in special and inclusive education or related educational fields to contribute to a more inclusive and equitable education system, both in Bangladesh and globally.
+
+💬 I am always open to meaningful conversations, collaborative initiatives, and research opportunities that aim to promote human rights and make education accessible for all. Let's connect!
+
+
 ## 🎓 Education
 **B.Ed. (Honours)**, [Special and Inclusive Education], Institute of Education and Research, University of Rajshahi
 
