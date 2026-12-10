@@ -8,7 +8,7 @@
 
 Aspiring web developer building websites with HTML,CSS,Javascript. 
 
-## 👤 About Me
+> * ## 👤 About Me *
 I am currently an undergraduate student in Special Education at the Institute of Education and Research, University of Rajshahi. My academic journey is driven by a deep commitment to inclusive education and creating meaningful change in the lives of children with diverse needs.
 
 Beyond the classroom, I'm a Human Rights Activist. I actively serve as a volunteer at Human Rights Development Centre (HRDC), a non-profit organization in Bangladesh dedicated to advancing human rights, democracy, and providing psychosocial support to survivors of violence. At HRDC, we committed to promoting and protecting human rights across Bangladesh. In collaboration with our partners, we work to eliminate discrimination, torture, and all forms of abuse; support the rehabilitation and empowerment of survivors.
@@ -20,23 +20,23 @@ My work intersects human rights, inclusive education, social equity, community e
 💬 I am always open to meaningful conversations, collaborative initiatives, and research opportunities that aim to promote human rights and make education accessible for all. Let's connect!
 
 
-## 🎓 Education
+> * ## 🎓 Education *
 **B.Ed. (Honours)**, [Special and Inclusive Education], Institute of Education and Research, University of Rajshahi
 
-## 🚀 Projects
+> * ## 🚀 Projects *
 
 | Project | Description | Link |
 |---|---|---|
 | Personal Portfolio | My personal portfolio website | [Visit](https://arshpartho11-debug.github.io/) |
 | IER Elite VIII Batch Website | Official batch website of IER Elite VIII, University of Rajshahi | [Repository](https://github.com/arshpartho11-debug/ier.ru.elite.viii) |
 
-## 🛠️ Skills
+> * ## 🛠️ Skills *
 - HTML5
 - CSS3
 - JavaScript 
 - Python 
 
-## 📫 Contact
+> * ## 📫 Contact *
 - Email: parthoarsh929@gmail.com
 - LinkedIn: [linkedin.com/in/this-is-partho](https://linkedin.com/in/this-is-partho)
 - ORCID: [orcid.org/0009-0003-1167-9434](https://orcid.org/0009-0003-1167-9434)
