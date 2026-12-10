@@ -6,7 +6,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-Aspiring web developer building websites with HTML,CSS,Javascript. Currently studying [Special and Inclusive Education / B.Ed. (Honours)].
+Aspiring web developer building websites with HTML,CSS,Javascript. Currently studying [Special and Inclusive Education / B.Ed. (Honours) at University of Rajshahi].
 
 ## 🎓 Education
 **B.Ed. (Honours)**, [Special and Inclusive Education], Institute of Education and Research, University of Rajshahi
@@ -29,3 +29,7 @@ Aspiring web developer building websites with HTML,CSS,Javascript. Currently stu
 - Email: parthoarsh929@gmail.com
 - LinkedIn: [linkedin.com/in/this-is-partho](https://linkedin.com/in/this-is-partho)
 - ORCID: [orcid.org/0009-0003-1167-9434](https://orcid.org/0009-0003-1167-9434)
+
+---
+
+> *Let's Change for a Better World.*
