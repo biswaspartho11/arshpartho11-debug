@@ -1,23 +1,26 @@
-# Hi, I'm M. Biswas Partho 👋
+# M. Biswas Partho
 
-I'm a student of Institute of Education and Research (IER), University of Rajshahi, and I'm learning web development.
+**Undergraduate Student** | Institute of Education and Research (IER), University of Rajshahi
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+
+Aspiring web developer building websites with HTML. Currently studying [Special and Inclusive Education / B.Ed. (Honours)].
 
 ## 🎓 Education
-- B.Ed. (Honours), Institute of Education and Research, University of Rajshahi
+**B.Ed. (Honours)**, [Special and Inclusive Education], Institute of Education and Research, University of Rajshahi
 
-## 💻 What I'm working on
-- Building static websites with HTML and CSS
-- [Add one sentence about what you're learning next]
+## 🚀 Projects
+
+| Project | Description | Link |
+|---|---|---|
+| Personal Portfolio | My personal portfolio website | [Visit](https://arshpartho11-debug.github.io/) |
+| IER Elite VIII Batch Website | Official batch website of IER Elite VIII, University of Rajshahi | [Repository](https://github.com/arshpartho11-debug/ier.ru.elite.viii) |
+| My First Portfolio | My first project-based web development project | [Repository](https://github.com/arshpartho11-debug/my-first-portfolio) |
 
 ## 🛠️ Skills
-- HTML (current)
-- [Add only skills you have used in a project]
-
-## 📂 Projects
-- [Portfolio website](https://arshpartho11-debug.github.io): my personal portfolio
-- [IER Elite VIII batch website](https://github.com/arshpartho11-debug/ier.ru.elite.viii): official batch website
-- [My first portfolio](https://github.com/arshpartho11-debug/my-first-portfolio): my first project-based web project
+- HTML
 
 ## 📫 Contact
 - Email: parthoarsh929@gmail.com
-- LinkedIn: linkedin.com/in/this-is-partho
+- LinkedIn: [linkedin.com/in/this-is-partho](https://linkedin.com/in/this-is-partho)
+- ORCID: [orcid.org/0009-0003-1167-9434](https://orcid.org/0009-0003-1167-9434)
