@@ -17,7 +17,6 @@ Aspiring web developer building websites with HTML,CSS,Javascript. Currently stu
 |---|---|---|
 | Personal Portfolio | My personal portfolio website | [Visit](https://arshpartho11-debug.github.io/) |
 | IER Elite VIII Batch Website | Official batch website of IER Elite VIII, University of Rajshahi | [Repository](https://github.com/arshpartho11-debug/ier.ru.elite.viii) |
-| My First Portfolio | My first project-based web development project | [Repository](https://github.com/arshpartho11-debug/my-first-portfolio) |
 
 ## 🛠️ Skills
 - HTML5
